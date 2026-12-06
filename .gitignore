@@ -1,0 +1,23 @@
+# Build output
+build/
+dist/
+*.apk
+*.aab
+
+# Local JDK + Android SDK
+.toolchain/
+
+# Signing material — never commit
+keystore/
+*.jks
+*.keystore
+*.p12
+keystore.properties
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+local.properties
