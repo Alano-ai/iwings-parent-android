@@ -16,7 +16,7 @@
 
 | 项目 | 值 |
 | --- | --- |
-| 应用名 | 家长端 |
+| 应用名 | iWings 家长端 |
 | 包名 (applicationId) | `com.iwings.parent` |
 | 版本 | 1.0.0 (versionCode 1) |
 | minSdk / targetSdk | 24 / 34 |
